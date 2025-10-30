@@ -1,0 +1,13 @@
+### Crear producto
+POST http://localhost:8081/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Queso maduro",
+  "price": 4.50,
+  "stock": 20,
+  "categoryName": "Lacteos"
+}
+
+### Obtener por ID
+GET http://localhost:8081/api/v1/products/1
